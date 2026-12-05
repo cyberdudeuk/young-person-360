@@ -13,6 +13,9 @@ C8  no auto-fit grid has an uncapped minimum width (Young Person 360º overflowe
 C9  every YAML and CFF file parses (an unquoted "360º: before" in the contact form would have made GitHub drop it)
 C10 no personal details of the maintainer (name, ORCID iD, role, directorate) in any file of the repository; the
     colophon names no owner and contact is by the public form only (23 November 2026)
+C11 the council children's data gaps feed (data/council-children-data-gaps.json, tools/council_gaps.py) adds up:
+    each record type's councils keeping it equal those with and without a catalogue record, and match the councils
+    listed; it names its source commit and carries its caution that a gap is a missing record, not missing data
 
 C3 and C10 compare hashed words and phrases, so this file never spells out what it keeps out. Each list also holds a
 canary that the negative test plants, which proves the matching works.
@@ -21,6 +24,7 @@ Run:  python3 tools/check.py              all checks
       python3 tools/check.py --negative   break each check on a copy and prove it fails
 """
 import hashlib
+import json
 import re
 import shutil
 import sys
@@ -105,6 +109,30 @@ def problems(root):
             out.append(f'C3 {f} names the former office or the team')
         if _hashed_hits(t, PERSONAL):
             out.append(f'C10 {f} carries a personal detail of the maintainer')
+    out += _feed_problems(root)
+    return out
+
+
+def _feed_problems(root):
+    f = Path(root) / 'data' / 'council-children-data-gaps.json'
+    if not f.exists():
+        return ['C11 data/council-children-data-gaps.json is missing']
+    try:
+        feed = json.loads(f.read_text(encoding='utf-8'))
+    except ValueError as e:
+        return [f'C11 the feed does not parse: {e}']
+    out = []
+    if not re.fullmatch(r'[0-9a-f]{40}', feed.get('source', {}).get('commit', '')):
+        out.append('C11 the feed does not name its source commit')
+    if 'not that the data does not exist' not in feed.get('caution', ''):
+        out.append('C11 the feed has lost its caution')
+    for t in feed.get('types', []):
+        listed = [c for c in feed.get('councils', []) if t['id'] in c['holds']]
+        missing = [c for c in listed if t['id'] in c['missing']]
+        if t['councilsHolding'] != t['councilsShowing'] + t['councilsMissing']:
+            out.append(f"C11 {t['id']}: councils keeping it do not equal those with and without a record")
+        if t['councilsHolding'] != len(listed) or t['councilsMissing'] != len(missing):
+            out.append(f"C11 {t['id']}: the counts do not match the councils listed")
     return out
 
 
@@ -125,6 +153,7 @@ BREAKS = {
     'C8': lambda r: _edit(r, 'index.html', lambda t: t.replace('</style>', '.x{grid-template-columns:repeat(auto-fit,minmax(19rem,1fr))}</style>', 1)),
     'C9': lambda r: _edit(r, '.github/ISSUE_TEMPLATE/config.yml', lambda t: t + '\nbroken: [unclosed\n'),
     'C10': lambda r: _edit(r, 'CITATION.cff', lambda t: t + '# ' + 'zz-canary-' + 'c10' + '\n'),
+    'C11': lambda r: _edit(r, 'data/council-children-data-gaps.json', lambda t: t.replace('"councilsShowing": 6', '"councilsShowing": 7', 1)),
 }
 
 

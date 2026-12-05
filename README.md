@@ -16,6 +16,19 @@ A prototype and independent analysis, not an official government service. Journe
 - **Departure events:** the moments a child leaves oversight, which the NEET and adult portals pick up.
 - **History, the four nations, and the options** for joining the records up.
 
+## Council records about children
+
+[Where the national catalogue is silent](docs/council-children-data-gaps.md): for every council, which of its
+records about children (children in need, children in care and care leavers, special educational needs, school
+census, admissions, free school meals) and families with children (homelessness, domestic abuse safe accommodation)
+have no catalogue record on data.gov.uk. Of the 153 councils that keep looked-after children and care leaver records,
+6 have one. A gap is a missing catalogue record, not missing data: most of these records must never be open.
+
+The feed, [`data/council-children-data-gaps.json`](data/council-children-data-gaps.json), is built by
+`tools/council_gaps.py` from the [Public Sector Data Quality Commons catalogue](https://github.com/cyberdudeuk/dq-commons/tree/main/catalogue)
+at a pinned commit (CC BY 4.0). It sits beside the page rather than in it, because the page is rebuilt from its
+artifact. Check C11 makes sure its figures add up.
+
 ## How it fits with the other 360º portals
 
 Each topic lives in one place, and the others link to it
@@ -39,12 +52,12 @@ The fixes that belong in the artifact too (contact, names, layout, the page's ow
 they were carried back into the artifact on 22 November 2026, and the build confirms them rather than reapplying
 them. `python3 tools/publish.py --source export.html out.html` applies only those, for republishing the artifact.
 
-The page runs 107 checks on itself in your browser, each with a negative test. `tools/check.py` runs 11 checks in CI,
+The page runs 107 checks on itself in your browser, each with a negative test. `tools/check.py` runs 12 checks in CI,
 each proved by a deliberate break (`--negative`).
 
 ```
 python3 tools/publish.py path/to/export.html   # after editing the artifact
-python3 tools/check.py                          # 11 checks
+python3 tools/check.py                          # 12 checks
 python3 tools/check.py --negative               # prove each check fails when it should
 ```
 
