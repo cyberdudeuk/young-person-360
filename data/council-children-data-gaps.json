@@ -1,0 +1,6007 @@
+{
+ "title": "Council records about children: where data.gov.uk has no catalogue record",
+ "source": {
+  "repository": "https://github.com/cyberdudeuk/dq-commons",
+  "path": "catalogue/",
+  "commit": "79096e3f97062cc5f59d7d202d0a35ebe0495a56",
+  "commitDate": "2026-12-05",
+  "licence": "CC BY 4.0 (built from Open Government Licence v3.0 data)"
+ },
+ "caution": "A gap means no catalogue record was found on data.gov.uk, not that the data does not exist. Most of these records hold personal data and must never be open: the gap is in the metadata. Keyword matching can miss a record published under another name or elsewhere. These record types are defined for England; Wales, Scotland and Northern Ireland keep their own equivalents, not yet listed.",
+ "councilsInUK": 398,
+ "councilsByNation": {
+  "England": 333,
+  "Northern Ireland": 11,
+  "Scotland": 32,
+  "Wales": 22
+ },
+ "councilsHoldingAny": 317,
+ "councilsHoldingAnyByNation": {
+  "England": 317
+ },
+ "types": [
+  {
+   "id": "LA04",
+   "name": "Children in need records",
+   "about": "children",
+   "peopleAtRisk": "Children and families in contact with children's social care, including disabled children.",
+   "sharedWith": [
+    "department-for-education"
+   ],
+   "route": "statutory data return (children in need census)",
+   "open": "aggregate",
+   "nations": [
+    "England"
+   ],
+   "source": "https://www.gov.uk/guidance/children-in-need-census",
+   "councilsHolding": 153,
+   "councilsShowing": 4,
+   "councilsMissing": 149
+  },
+  {
+   "id": "LA05",
+   "name": "Looked-after children and care leavers records",
+   "about": "children",
+   "peopleAtRisk": "Children in care and care leavers. GOV.UK has no journey for leaving care, so this data is how their needs are seen.",
+   "sharedWith": [
+    "department-for-education"
+   ],
+   "route": "statutory data return (SSDA903)",
+   "open": "aggregate",
+   "nations": [
+    "England"
+   ],
+   "source": "https://www.gov.uk/guidance/children-looked-after-return",
+   "councilsHolding": 153,
+   "councilsShowing": 6,
+   "councilsMissing": 147
+  },
+  {
+   "id": "LA06",
+   "name": "Special educational needs and EHC plan records",
+   "about": "children",
+   "peopleAtRisk": "Disabled children and young people and those with special educational needs.",
+   "sharedWith": [
+    "department-for-education"
+   ],
+   "route": "statutory data return (SEN2)",
+   "open": "aggregate",
+   "nations": [
+    "England"
+   ],
+   "source": "https://www.gov.uk/guidance/special-educational-needs-survey",
+   "councilsHolding": 153,
+   "councilsShowing": 7,
+   "councilsMissing": 146
+  },
+  {
+   "id": "LA16",
+   "name": "Pupil and school census records",
+   "about": "children",
+   "peopleAtRisk": "Children eligible for free school meals, children with special educational needs and children missing education.",
+   "sharedWith": [
+    "department-for-education"
+   ],
+   "route": "statutory data returns (school census; early years census)",
+   "open": "aggregate",
+   "nations": [
+    "England"
+   ],
+   "source": "https://www.gov.uk/guidance/complete-the-school-census",
+   "councilsHolding": 153,
+   "councilsShowing": 11,
+   "councilsMissing": 142
+  },
+  {
+   "id": "LA17",
+   "name": "School admissions",
+   "about": "children",
+   "peopleAtRisk": "Children in care, children with EHC plans and families who move often.",
+   "sharedWith": [
+    "department-for-education"
+   ],
+   "route": "admissions data returns",
+   "open": "aggregate",
+   "nations": [
+    "England"
+   ],
+   "source": "https://www.gov.uk/government/publications/school-admissions-code--2",
+   "councilsHolding": 153,
+   "councilsShowing": 12,
+   "councilsMissing": 141
+  },
+  {
+   "id": "LA18",
+   "name": "Free school meals eligibility",
+   "about": "children",
+   "peopleAtRisk": "Children in low-income families.",
+   "sharedWith": [
+    "department-for-education",
+    "department-for-work-pensions"
+   ],
+   "route": "Eligibility Checking System",
+   "open": "aggregate",
+   "nations": [
+    "England"
+   ],
+   "source": "https://www.gov.uk/apply-free-school-meals",
+   "councilsHolding": 153,
+   "councilsShowing": 4,
+   "councilsMissing": 149
+  },
+  {
+   "id": "LA07",
+   "name": "Homelessness case records",
+   "about": "families with children",
+   "peopleAtRisk": "People who are homeless or at risk, including people fleeing domestic abuse, care leavers and people with disabilities.",
+   "sharedWith": [
+    "ministry-of-housing-communities-local-government"
+   ],
+   "route": "statutory data return (H-CLIC)",
+   "open": "aggregate",
+   "nations": [
+    "England"
+   ],
+   "source": "https://www.gov.uk/guidance/homelessness-data-notes-and-definitions",
+   "councilsHolding": 296,
+   "councilsShowing": 15,
+   "councilsMissing": 281
+  },
+  {
+   "id": "LA20",
+   "name": "Domestic abuse safe accommodation",
+   "about": "families with children",
+   "peopleAtRisk": "Victims and survivors of domestic abuse and their children.",
+   "sharedWith": [
+    "ministry-of-housing-communities-local-government"
+   ],
+   "route": "annual data return",
+   "open": "aggregate",
+   "nations": [
+    "England"
+   ],
+   "source": "https://www.gov.uk/government/collections/support-in-domestic-abuse-safe-accommodation",
+   "councilsHolding": 153,
+   "councilsShowing": 1,
+   "councilsMissing": 152
+  }
+ ],
+ "councils": [
+  {
+   "gss": "E06000001",
+   "name": "Hartlepool Borough Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000002",
+   "name": "Middlesbrough Borough Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000003",
+   "name": "Redcar and Cleveland Borough Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000004",
+   "name": "Stockton-on-Tees Borough Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000005",
+   "name": "Darlington Borough Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000006",
+   "name": "Halton Borough Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000007",
+   "name": "Warrington Borough Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000008",
+   "name": "Blackburn with Darwen Borough Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000009",
+   "name": "Blackpool Borough Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000010",
+   "name": "Hull City Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000011",
+   "name": "East Riding of Yorkshire Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000012",
+   "name": "North East Lincolnshire Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000013",
+   "name": "North Lincolnshire Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000014",
+   "name": "City of York Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": []
+  },
+  {
+   "gss": "E06000015",
+   "name": "Derby City Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000016",
+   "name": "Leicester City Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000017",
+   "name": "Rutland County Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000018",
+   "name": "Nottingham City Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000019",
+   "name": "Herefordshire Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000020",
+   "name": "Telford & Wrekin Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000021",
+   "name": "Stoke-on-Trent City Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000022",
+   "name": "Bath and North East Somerset Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000023",
+   "name": "Bristol City Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000024",
+   "name": "North Somerset Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000025",
+   "name": "South Gloucestershire Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000026",
+   "name": "Plymouth City Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000027",
+   "name": "Torbay Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000030",
+   "name": "Swindon Borough Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000031",
+   "name": "Peterborough City Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000032",
+   "name": "Luton Borough Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000033",
+   "name": "Southend-on-Sea Borough Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000034",
+   "name": "Thurrock Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000035",
+   "name": "Medway Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000036",
+   "name": "Bracknell Forest Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000037",
+   "name": "West Berkshire Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000038",
+   "name": "Reading Borough Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000039",
+   "name": "Slough Borough Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000040",
+   "name": "Royal Borough of Windsor and Maidenhead",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000041",
+   "name": "Wokingham Borough Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000042",
+   "name": "Milton Keynes City Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000043",
+   "name": "Brighton and Hove City Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000044",
+   "name": "Portsmouth City Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000045",
+   "name": "Southampton City Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000046",
+   "name": "Isle of Wight Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000047",
+   "name": "Durham County Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000049",
+   "name": "Cheshire East Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000050",
+   "name": "Cheshire West and Chester Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000051",
+   "name": "Shropshire Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000052",
+   "name": "Cornwall Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000053",
+   "name": "Council of the Isles of Scilly",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000054",
+   "name": "Wiltshire Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000055",
+   "name": "Bedford Borough Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000056",
+   "name": "Central Bedfordshire Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000057",
+   "name": "Northumberland County Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000058",
+   "name": "Bournemouth, Christchurch and Poole Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000059",
+   "name": "Dorset Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000060",
+   "name": "Buckinghamshire Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000061",
+   "name": "North Northamptonshire Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000062",
+   "name": "West Northamptonshire Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000063",
+   "name": "Cumberland Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000064",
+   "name": "Westmorland and Furness Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000065",
+   "name": "North Yorkshire Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA06",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E06000066",
+   "name": "Somerset Council",
+   "type": "Unitary authority",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E07000008",
+   "name": "Cambridge City Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000009",
+   "name": "East Cambridgeshire District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000010",
+   "name": "Fenland District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000011",
+   "name": "Huntingdonshire District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000012",
+   "name": "South Cambridgeshire District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000032",
+   "name": "Amber Valley Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000033",
+   "name": "Bolsover District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000034",
+   "name": "Chesterfield Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000035",
+   "name": "Derbyshire Dales District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000036",
+   "name": "Erewash Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000037",
+   "name": "High Peak Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000038",
+   "name": "North East Derbyshire District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000039",
+   "name": "South Derbyshire District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000040",
+   "name": "East Devon District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000041",
+   "name": "Exeter City Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000042",
+   "name": "Mid Devon District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000043",
+   "name": "North Devon District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000044",
+   "name": "South Hams District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000045",
+   "name": "Teignbridge District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000046",
+   "name": "Torridge District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000047",
+   "name": "West Devon Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000061",
+   "name": "Eastbourne Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000062",
+   "name": "Hastings Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000063",
+   "name": "Lewes District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000064",
+   "name": "Rother District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000065",
+   "name": "Wealden District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000066",
+   "name": "Basildon Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000067",
+   "name": "Braintree District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000068",
+   "name": "Brentwood Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000069",
+   "name": "Castle Point Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000070",
+   "name": "Chelmsford City Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000071",
+   "name": "Colchester City Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": []
+  },
+  {
+   "gss": "E07000072",
+   "name": "Epping Forest District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000073",
+   "name": "Harlow District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000074",
+   "name": "Maldon District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000075",
+   "name": "Rochford District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000076",
+   "name": "Tendring District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000077",
+   "name": "Uttlesford District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000078",
+   "name": "Cheltenham Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000079",
+   "name": "Cotswold District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000080",
+   "name": "Forest of Dean District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000081",
+   "name": "Gloucester City Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000082",
+   "name": "Stroud District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000083",
+   "name": "Tewkesbury Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000084",
+   "name": "Basingstoke and Deane Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000085",
+   "name": "East Hampshire District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000086",
+   "name": "Eastleigh Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000087",
+   "name": "Fareham Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000088",
+   "name": "Gosport Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000089",
+   "name": "Hart District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000090",
+   "name": "Havant Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000091",
+   "name": "New Forest District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000092",
+   "name": "Rushmoor Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000093",
+   "name": "Test Valley Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000094",
+   "name": "Winchester City Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000095",
+   "name": "Broxbourne Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000096",
+   "name": "Dacorum Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000098",
+   "name": "Hertsmere Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000099",
+   "name": "North Hertfordshire District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000102",
+   "name": "Three Rivers District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000103",
+   "name": "Watford Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000105",
+   "name": "Ashford Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000106",
+   "name": "Canterbury City Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000107",
+   "name": "Dartford Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000108",
+   "name": "Dover District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000109",
+   "name": "Gravesham Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000110",
+   "name": "Maidstone Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000111",
+   "name": "Sevenoaks District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000112",
+   "name": "Folkestone and Hythe Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000113",
+   "name": "Swale Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000114",
+   "name": "Thanet District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000115",
+   "name": "Tonbridge and Malling Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000116",
+   "name": "Tunbridge Wells Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000117",
+   "name": "Burnley Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000118",
+   "name": "Chorley Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000119",
+   "name": "Fylde Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000120",
+   "name": "Hyndburn Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000121",
+   "name": "Lancaster City Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000122",
+   "name": "Pendle Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000123",
+   "name": "Preston City Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000124",
+   "name": "Ribble Valley Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000125",
+   "name": "Rossendale Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000126",
+   "name": "South Ribble Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000127",
+   "name": "West Lancashire Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000128",
+   "name": "Wyre Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000129",
+   "name": "Blaby District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": []
+  },
+  {
+   "gss": "E07000130",
+   "name": "Charnwood Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000131",
+   "name": "Harborough District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000132",
+   "name": "Hinckley and Bosworth Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000133",
+   "name": "Melton Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000134",
+   "name": "North West Leicestershire District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000135",
+   "name": "Oadby and Wigston Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000136",
+   "name": "Boston Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000137",
+   "name": "East Lindsey District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000138",
+   "name": "City of Lincoln Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000139",
+   "name": "North Kesteven District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000140",
+   "name": "South Holland District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000141",
+   "name": "South Kesteven District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000142",
+   "name": "West Lindsey District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000143",
+   "name": "Breckland District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000144",
+   "name": "Broadland District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000145",
+   "name": "Great Yarmouth Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000146",
+   "name": "Borough Council of King's Lynn and West Norfolk",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000147",
+   "name": "North Norfolk District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000148",
+   "name": "Norwich City Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000149",
+   "name": "South Norfolk District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000170",
+   "name": "Ashfield District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000171",
+   "name": "Bassetlaw District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000172",
+   "name": "Broxtowe Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000173",
+   "name": "Gedling Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000174",
+   "name": "Mansfield District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000175",
+   "name": "Newark and Sherwood District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000176",
+   "name": "Rushcliffe Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000177",
+   "name": "Cherwell District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000178",
+   "name": "Oxford City Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000179",
+   "name": "South Oxfordshire District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000180",
+   "name": "Vale of White Horse District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000181",
+   "name": "West Oxfordshire District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000192",
+   "name": "Cannock Chase District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000193",
+   "name": "East Staffordshire Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000194",
+   "name": "Lichfield District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000195",
+   "name": "Newcastle-under-Lyme Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000196",
+   "name": "South Staffordshire Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000197",
+   "name": "Stafford Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000198",
+   "name": "Staffordshire Moorlands District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000199",
+   "name": "Tamworth Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000200",
+   "name": "Babergh District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": []
+  },
+  {
+   "gss": "E07000202",
+   "name": "Ipswich Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": []
+  },
+  {
+   "gss": "E07000203",
+   "name": "Mid Suffolk District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": []
+  },
+  {
+   "gss": "E07000207",
+   "name": "Elmbridge Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000208",
+   "name": "Epsom and Ewell Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000209",
+   "name": "Guildford Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000210",
+   "name": "Mole Valley District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000211",
+   "name": "Reigate and Banstead Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000212",
+   "name": "Runnymede Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000213",
+   "name": "Spelthorne Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000214",
+   "name": "Surrey Heath Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000215",
+   "name": "Tandridge District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000216",
+   "name": "Waverley Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000217",
+   "name": "Woking Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000218",
+   "name": "North Warwickshire Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000219",
+   "name": "Nuneaton and Bedworth Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000220",
+   "name": "Rugby Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000221",
+   "name": "Stratford-on-Avon District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000222",
+   "name": "Warwick District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000223",
+   "name": "Adur District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000224",
+   "name": "Arun District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000225",
+   "name": "Chichester District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000226",
+   "name": "Crawley Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000227",
+   "name": "Horsham District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000228",
+   "name": "Mid Sussex District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000229",
+   "name": "Worthing Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000234",
+   "name": "Bromsgrove District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000235",
+   "name": "Malvern Hills District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000236",
+   "name": "Redditch Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000237",
+   "name": "Worcester City Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000238",
+   "name": "Wychavon District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000239",
+   "name": "Wyre Forest District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000240",
+   "name": "St Albans City and District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000241",
+   "name": "Welwyn Hatfield Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000242",
+   "name": "East Hertfordshire District Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000243",
+   "name": "Stevenage Borough Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": [
+    "LA07"
+   ]
+  },
+  {
+   "gss": "E07000244",
+   "name": "East Suffolk Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": []
+  },
+  {
+   "gss": "E07000245",
+   "name": "West Suffolk Council",
+   "type": "Non-metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA07"
+   ],
+   "missing": []
+  },
+  {
+   "gss": "E08000001",
+   "name": "Bolton Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000002",
+   "name": "Bury Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000003",
+   "name": "Manchester City Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000004",
+   "name": "Oldham Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000005",
+   "name": "Rochdale Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000006",
+   "name": "Salford City Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000007",
+   "name": "Stockport Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000008",
+   "name": "Tameside Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000009",
+   "name": "Trafford Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000010",
+   "name": "Wigan Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000011",
+   "name": "Knowsley Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000012",
+   "name": "Liverpool City Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000013",
+   "name": "St Helens Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000014",
+   "name": "Sefton Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000015",
+   "name": "Wirral Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000017",
+   "name": "Doncaster Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000018",
+   "name": "Rotherham Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000021",
+   "name": "Newcastle City Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000022",
+   "name": "North Tyneside Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000023",
+   "name": "South Tyneside Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000024",
+   "name": "Sunderland City Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000025",
+   "name": "Birmingham City Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000026",
+   "name": "Coventry City Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000027",
+   "name": "Dudley Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000028",
+   "name": "Sandwell Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000029",
+   "name": "Solihull Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000030",
+   "name": "Walsall Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000031",
+   "name": "City of Wolverhampton Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000032",
+   "name": "City of Bradford Metropolitan District Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000033",
+   "name": "Calderdale Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA05",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000034",
+   "name": "Kirklees Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000035",
+   "name": "Leeds City Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000036",
+   "name": "Wakefield Metropolitan District Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000037",
+   "name": "Gateshead Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000038",
+   "name": "Barnsley Metropolitan Borough Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E08000039",
+   "name": "Sheffield City Council",
+   "type": "Metropolitan district",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000001",
+   "name": "City of London Corporation",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000002",
+   "name": "London Borough of Barking and Dagenham",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000003",
+   "name": "London Borough of Barnet",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000004",
+   "name": "London Borough of Bexley",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000005",
+   "name": "London Borough of Brent",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000006",
+   "name": "London Borough of Bromley",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000007",
+   "name": "London Borough of Camden",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000008",
+   "name": "London Borough of Croydon",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000009",
+   "name": "London Borough of Ealing",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000010",
+   "name": "London Borough of Enfield",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000011",
+   "name": "Royal Borough of Greenwich",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000012",
+   "name": "London Borough of Hackney",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000013",
+   "name": "London Borough of Hammersmith & Fulham",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000014",
+   "name": "London Borough of Haringey",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000015",
+   "name": "London Borough of Harrow",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000016",
+   "name": "London Borough of Havering",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000017",
+   "name": "London Borough of Hillingdon",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000018",
+   "name": "London Borough of Hounslow",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000019",
+   "name": "London Borough of Islington",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000020",
+   "name": "Royal Borough of Kensington and Chelsea",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000021",
+   "name": "Royal Borough of Kingston upon Thames",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000022",
+   "name": "London Borough of Lambeth",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000023",
+   "name": "London Borough of Lewisham",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000024",
+   "name": "London Borough of Merton",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000025",
+   "name": "London Borough of Newham",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000026",
+   "name": "London Borough of Redbridge",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000027",
+   "name": "London Borough of Richmond upon Thames",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000028",
+   "name": "London Borough of Southwark",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000029",
+   "name": "London Borough of Sutton",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000030",
+   "name": "London Borough of Tower Hamlets",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000031",
+   "name": "London Borough of Waltham Forest",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000032",
+   "name": "London Borough of Wandsworth",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E09000033",
+   "name": "City of Westminster",
+   "type": "London borough",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000003",
+   "name": "Cambridgeshire County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000007",
+   "name": "Derbyshire County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000008",
+   "name": "Devon County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000011",
+   "name": "East Sussex County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000012",
+   "name": "Essex County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000013",
+   "name": "Gloucestershire County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000014",
+   "name": "Hampshire County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000015",
+   "name": "Hertfordshire County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000016",
+   "name": "Kent County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000017",
+   "name": "Lancashire County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000018",
+   "name": "Leicestershire County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000019",
+   "name": "Lincolnshire County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000020",
+   "name": "Norfolk County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000024",
+   "name": "Nottinghamshire County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000025",
+   "name": "Oxfordshire County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000028",
+   "name": "Staffordshire County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000029",
+   "name": "Suffolk County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000030",
+   "name": "Surrey County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000031",
+   "name": "Warwickshire County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000032",
+   "name": "West Sussex County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  },
+  {
+   "gss": "E10000034",
+   "name": "Worcestershire County Council",
+   "type": "County council",
+   "nation": "England",
+   "holds": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ],
+   "missing": [
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA16",
+    "LA17",
+    "LA18",
+    "LA20"
+   ]
+  }
+ ]
+}

@@ -1,5 +1,13 @@
 # Changelog
 
+## 5 December 2026: council records about children
+
+- New feed `data/council-children-data-gaps.json` and page `docs/council-children-data-gaps.md`. For every UK council, they show which of its records about children and families have no catalogue record on data.gov.uk, and who is at risk when each is missing. Built by `tools/council_gaps.py` from the Public Sector Data Quality Commons catalogue at commit 79096e3 (CC BY 4.0).
+  - Of the 153 councils that keep looked-after children and care leaver records, 6 have a catalogue record.
+  - 138 of the 153 councils with children's services show none of their records about children.
+  - Wales, Scotland and Northern Ireland are not yet covered.
+- New check C11, with a deliberate break, keeps the feed's figures adding up.
+
 ## 23 November 2026: no named owner; contact by form only
 
 - The colophon, the accessibility statement, the citation file, the licence and the catalogue entry no longer name a
