@@ -86,20 +86,20 @@ def page(feed):
     lines = [
         "# Council records about children: where the catalogue is silent",
         "",
-        f"Built from the [Public Sector Data Quality Commons catalogue]({feed['source']['repository']}/tree/main/catalogue) "
+        (f"Built from the [Public Sector Data Quality Commons catalogue]({feed['source']['repository']}/tree/main/catalogue) "
         f"at commit `{feed['source']['commit'][:7]}` ({feed['source']['commitDate']}). Machine-readable: "
-        "[`data/council-children-data-gaps.json`](../data/council-children-data-gaps.json).",
+        "[`data/council-children-data-gaps.json`](../data/council-children-data-gaps.json)."),
         "",
         "## What it shows",
         "",
-        f"- **Children in care and care leavers are almost invisible in the national catalogue.** Of the "
+        (f"- **Children in care and care leavers are almost invisible in the national catalogue.** Of the "
         f"{care['councilsHolding']} councils that keep looked-after children and care leaver records, "
         f"{care['councilsShowing']} have a catalogue record on data.gov.uk. Leaving care also has no GOV.UK journey, "
-        "so these records are the main place a care leaver's needs show in data.",
-        f"- **{none_shown} of the {len(with_child)} councils with children's services show none of their records about "
-        "children on data.gov.uk.**",
-        "- **Wales, Scotland and Northern Ireland are not yet covered.** These record types are defined for England; "
-        "the devolved nations keep their own equivalents.",
+        "so these records are the main place a care leaver's needs show in data."),
+        (f"- **{none_shown} of the {len(with_child)} councils with children's services show none of their records about "
+        "children on data.gov.uk.**"),
+        ("- **Wales, Scotland and Northern Ireland are not yet covered.** These record types are defined for England; "
+        "the devolved nations keep their own equivalents."),
         "",
         "## Each kind of record",
         "",
@@ -114,11 +114,11 @@ def page(feed):
         "## Read this with care",
         "",
         f"- {feed['caution']}",
-        "- A missing catalogue record is still a real gap. Without one, a department, a researcher or another council "
+        ("- A missing catalogue record is still a real gap. Without one, a department, a researcher or another council "
         "cannot tell the data exists, who holds it or who it is shared with, and the children it describes stay unseen "
-        "in national data.",
-        "- The catalogue's council record types are a judgement by the Data Quality Commons, not a government "
-        "classification. Each links to a GOV.UK page about it.",
+        "in national data."),
+        ("- The catalogue's council record types are a judgement by the Data Quality Commons, not a government "
+        "classification. Each links to a GOV.UK page about it."),
         "",
         "## Refresh",
         "",
@@ -127,8 +127,8 @@ def page(feed):
         "python3 tools/check.py",
         "```",
         "",
-        "Data: CC BY 4.0, from the Data Quality Commons catalogue, itself built from GOV.UK, data.gov.uk and ONS data "
-        "under the Open Government Licence v3.0.",
+        ("Data: CC BY 4.0, from the Data Quality Commons catalogue, itself built from GOV.UK, data.gov.uk and ONS data "
+        "under the Open Government Licence v3.0."),
         "",
     ]
     return "\n".join(lines)
