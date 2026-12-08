@@ -14,6 +14,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Privacy guard (no legal name in tracked files)
+        run: python3 .github/name-guard.py
       - run: pip install ruff==0.17.5 && ruff check tools
       # C5 redraws the QR code to compare it, with the same pinned package tools/publish.py uses.
       - run: pip install segno==1.6.6 pyyaml==6.0.2
