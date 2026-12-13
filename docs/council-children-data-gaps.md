@@ -1,6 +1,6 @@
 # Council records about children: where the catalogue is silent
 
-Built from the [Public Sector Data Quality Commons catalogue](https://github.com/cyberdudeuk/dq-commons/tree/main/catalogue) at commit `79096e3` (2026-12-05). Machine-readable: [`data/council-children-data-gaps.json`](../data/council-children-data-gaps.json).
+Built from the [Public Sector Data Quality Commons catalogue](https://github.com/cyberdudeuk/dq-commons/tree/main/catalogue) at commit `71dd17b` (2026-12-08). Machine-readable: [`data/council-children-data-gaps.json`](../data/council-children-data-gaps.json).
 
 ## What it shows
 
