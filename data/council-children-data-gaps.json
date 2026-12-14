@@ -3,8 +3,8 @@
  "source": {
   "repository": "https://github.com/cyberdudeuk/dq-commons",
   "path": "catalogue/",
-  "commit": "79096e3f97062cc5f59d7d202d0a35ebe0495a56",
-  "commitDate": "2026-12-05",
+  "commit": "71dd17b1b52cc521a43655bd536dea365f1eee63",
+  "commitDate": "2026-12-08",
   "licence": "CC BY 4.0 (built from Open Government Licence v3.0 data)"
  },
  "caution": "A gap means no catalogue record was found on data.gov.uk, not that the data does not exist. Most of these records hold personal data and must never be open: the gap is in the metadata. Keyword matching can miss a record published under another name or elsewhere. These record types are defined for England; Wales, Scotland and Northern Ireland keep their own equivalents, not yet listed.",
